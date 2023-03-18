@@ -19,7 +19,8 @@ It allows you to run DeckyCraft from Gaming Mode.
 1. Right-click it.
 1. Select _Properties_.
 1. (optional but recommended) Change name from _Prism Launcher_ to _DeckyCraft_.
-1. In the launch options, add `-l <instance_name>` at the end (without quotes!), e.g. `-l DeckyCraft_1.19.3-23032`.
+1. In the launch options, add `-l <instance_id>` at the end (without less-then and grather-then symbols!), e.g. `-l DeckyCraft_1.19.3-23032`.
+    * To find `instance_id`, right-click on the instance you want to know the ID of, and then click on _Instance Folder_ within the context menu. The name of the folder that opened is `instance_id`.
 
 ## Setting up Artwork
 At this moment we don't have Artwork for DeckyCraft, but you can use Prism Launcher or Minecraft Artwork. For more info, read info from [Prism Launcher website](https://prismlauncher.org/download/steam-deck/#setting-up-artwork).
