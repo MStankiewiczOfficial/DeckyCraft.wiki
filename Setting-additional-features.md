@@ -23,7 +23,7 @@ It allows you to run DeckyCraft from Gaming Mode.
     * To find `instance_id`, open Prism Launcher, right-click on the instance you want to know the ID of, and then click on _Instance Folder_ within the context menu. The name of the folder that opened is `instance_id`.
 
 ## Setting up Artwork
-At this moment we don't have Artwork for DeckyCraft, but you can use Prism Launcher or Minecraft Artwork. For more info, read info from [Prism Launcher website](https://prismlauncher.org/download/steam-deck/#setting-up-artwork).
+You can download Artwork from [here](https://github.com/MStankiewiczOfficial/DeckyCraft/raw/main/Steam%20Assets.zip).
 
 # Adding DeckyCraft controller configuration to Steam settings (soon!)
 
