@@ -1,4 +1,4 @@
-There are many ways to install DeckyCraft, but installation in Prism Launcher via CurseForge is recommended.
+There are many ways to install DeckyCraft, but installation in Prism Launcher via _Morinth_ is recommended.
 Below are some installation methods.
 
 # Installing Prism Launcher
@@ -9,13 +9,13 @@ Below are some installation methods.
 1. Download Prism Launcher from FlatHub.
     1. Open _Discovery_ app.
     1. Type _Prism Launcher_ and press _Enter_.
-        * If you're not using physical keyboard, press Steam + X to show on-screen keyboard.
+        * If you're not using a physical keyboard, press Steam + X to show the on-screen keyboard.
     1. Click _Install_ next to _Prism Launcher_.
 
-# Installing DeckyCraft via CurseForge
+# Installing DeckyCraft via Morinth
 1. Open Prism Launcher.
 1. Click _Add Instance_.
-1. Choose _CurseForge_.
+1. Choose _Morinth_.
 1. Type _DeckyCraft_ and press _Search_.
 1. Choose _DeckyCraft_ from the list and select version.
 1. Press _OK_.
